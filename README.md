@@ -11,6 +11,7 @@ Workshop-Slides/
 ├── AI/
 │   ├── ai-update/                     # Weekly Substack AI landscape update (models, apps, chips, semis)
 │   │   ├── README.md
+│   │   ├── ARC Research AI Update — Open models after the distillation crackdown, Nov 20, 2026.pdf
 │   │   ├── ARC Research AI Update — NVIDIA after Jensen, Nov 12, 2026.pdf
 │   │   ├── ARC Research Special Topics — Anthropic’s S-1 The IPO Teardown.pdf
 │   │   ├── ARC Research AI Update — AI Models & Semis, Nov 7, 2026.pdf
@@ -161,6 +162,7 @@ Agentic AI @ UIUC taught **AI, AI agents, and Claude Code** through weekly lectu
 My weekly update on the AI landscape for my Substack, covering models, applications, AI chips, and semiconductors.
 
 **Folder:** [`AI/ai-update`](./AI/ai-update) · [README](./AI/ai-update/README.md)
+- [`ARC Research AI Update — Open models after the distillation crackdown, Nov 20, 2026.pdf`](./AI/ai-update/ARC%20Research%20AI%20Update%20%E2%80%94%20Open%20models%20after%20the%20distillation%20crackdown%2C%20Nov%2020%2C%202026.pdf) · 37 slides — **Open models after the distillation crackdown (Nov 20, 2026)**: labs cut off distillation: Anthropic's harvest down 90–99%, open models' gap widened as the benchmark changed, the US–China gap back to 12.8 points, and why Gemini may be the next teacher
 - [`ARC Research AI Update — NVIDIA after Jensen, Nov 12, 2026.pdf`](./AI/ai-update/ARC%20Research%20AI%20Update%20%E2%80%94%20NVIDIA%20after%20Jensen%2C%20Nov%2012%2C%202026.pdf) · 69 slides — **NVIDIA after Jensen (Nov 12, 2026)**: jensen Huang's exit: the probe, interim CEO Colette Kress, a $99.4B balance sheet, the Apple comparison and why this is not a Tim Cook moment
 - [`ARC Research Special Topics — Anthropic’s S-1 The IPO Teardown.pdf`](./AI/ai-update/ARC%20Research%20Special%20Topics%20%E2%80%94%20Anthropic%E2%80%99s%20S-1%20The%20IPO%20Teardown.pdf) · 86 slides — **Anthropic's S-1: the IPO teardown (Nov 10, 2026)**: Anthropic's IPO at $70–$78 a share: $33.2B of revenue in nine months, a $104B loss that is mostly accounting, an $895B compute bill and founder control · [watch the talk](https://www.youtube.com/watch?v=Mpze8dW0fSo)
 - [`ARC Research AI Update — AI Models & Semis, Nov 7, 2026.pdf`](./AI/ai-update/ARC%20Research%20AI%20Update%20%E2%80%94%20AI%20Models%20%26%20Semis%2C%20Nov%207%2C%202026.pdf) · 46 slides — **AI models & semis update (Nov 7, 2026)**: how Thinking Machines and Cognition trained their new models, METR on AI R&D speed, TSMC's 3D DRAM and DeepSeek on Ascend
