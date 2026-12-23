@@ -6,7 +6,7 @@ Slides from my **personal YouTube videos**, where I share educational content on
 
 ## Videos
 
-- [How Anthropic Trains and Aligns Claude](https://www.youtube.com/watch?v=R6ML5AsFZbE)
+- [AI Psychosis #1: Opus 5.6, OpenAI Voyager & Anthropic's Alignment Research Explained](https://www.youtube.com/watch?v=R6ML5AsFZbE)
 - [From Prompt to Graph](https://www.youtube.com/watch?v=xTCEF4jJhNs)
 - [Intro to Coding Agents](https://www.youtube.com/watch?v=D5-rEqr8ogk)
 
