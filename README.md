@@ -25,6 +25,7 @@ Workshop-Slides/
 │   ├── education/
 │   │   ├── personal-education/        # Slides from my personal YouTube videos on AI and agents
 │   │   │   ├── README.md
+│   │   │   ├── ai-psychosis-2-rsi-and-robotics.pdf
 │   │   │   ├── coding-agents-how-they-work.pdf
 │   │   │   ├── Education-Series-2- from-prompt-to-agent.pdf
 │   │   │   ├── how-anthropic-trains-and-aligns-claude.pdf
@@ -139,6 +140,7 @@ A nine-session workshop series taught for the Gies MSBA program, taking students
 ### Personal Education — AI Engineering Series (2026)
 Slides from my personal YouTube videos sharing education on AI and agents. Videos: [AI Psychosis #1: Opus 5.6, OpenAI Voyager & Anthropic's Alignment Research Explained](https://www.youtube.com/watch?v=R6ML5AsFZbE) · [From Prompt to Graph](https://www.youtube.com/watch?v=xTCEF4jJhNs) · [Intro to Coding Agents](https://www.youtube.com/watch?v=D5-rEqr8ogk) · [folder README](./AI/education/personal-education/README.md)
 
+- [`ai-psychosis-2-rsi-and-robotics.pdf`](./AI/education/personal-education/ai-psychosis-2-rsi-and-robotics.pdf) · 55 slides — **AI Psychosis #2: Thoughts on RSI and Robotics**: what recursive self-improvement is and how to spot it, then three papers — Waiting for Gödel (agents that edit their harness), SelfWrite (a model that edits its own weights) and AuroRUA (a robot agent trained on its own repaired failures) — combined into one loop.
 - [`how-anthropic-trains-and-aligns-claude.pdf`](./AI/education/personal-education/how-anthropic-trains-and-aligns-claude.pdf) · 52 slides — **How Anthropic Trains and Aligns Claude**: pretraining, supervised fine-tuning, the two RL phases and the constitution, walked through from Anthropic’s December 21, 2026 report, with how OpenAI, Gemini and the open-weight labs compare.
 - [`coding-agents-how-they-work.pdf`](./AI/education/personal-education/coding-agents-how-they-work.pdf) · 70 slides — **Coding Agents**: how they work, why they work, and how they differ — the loop inside every coding agent, the harness and sandbox around it, and a comparison of the main products.
 - [`prompt_to_graph_engineering.pdf`](./AI/education/personal-education/prompt_to_graph_engineering.pdf) · 48 slides — **From Prompt to Graph**: the five layers wrapped around the model (prompt, context, harness, loop, graph) and why each one had to exist.

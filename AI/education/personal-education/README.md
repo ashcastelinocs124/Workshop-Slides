@@ -16,6 +16,7 @@ Slides from my **personal YouTube videos**, where I share educational content on
 
 | File | Topic | Slides |
 |------|-------|--------|
+| [`ai-psychosis-2-rsi-and-robotics.pdf`](./ai-psychosis-2-rsi-and-robotics.pdf) | **AI Psychosis #2: Thoughts on RSI and Robotics**: what recursive self-improvement is and how to test for it, three papers (Waiting for Gödel, SelfWrite, AuroRUA), and one loop that combines them, told through a coffee-making robot | 55 |
 | [`how-anthropic-trains-and-aligns-claude.pdf`](./how-anthropic-trains-and-aligns-claude.pdf) | **How Anthropic Trains and Aligns Claude**: what alignment is, the three training stages and where alignment work happens in each, the constitution, how other labs compare, and what the results do and don't prove | 52 |
 | [`prompt_to_graph_engineering.pdf`](./prompt_to_graph_engineering.pdf) | **From Prompt to Graph**: the five layers we've wrapped around the model, and why each one had to exist | 48 |
 | [`coding-agents-how-they-work.pdf`](./coding-agents-how-they-work.pdf) | **Coding Agents: How They Work and How They Differ**: the loop inside every coding agent, the harness and sandbox around it, and how the main products compare | 70 |
